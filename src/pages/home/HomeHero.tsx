@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Pause, Play } from 'lucide-react';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { gsap, MOTION_OK, prefersReducedMotion, useGSAP } from '../../animation/gsap';
@@ -12,7 +12,6 @@ import { site } from '../../content/site';
 function useHeroVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [src, setSrc] = useState<string>();
-  const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
@@ -24,23 +23,10 @@ function useHeroVideo() {
     const video = ref.current;
     if (!video || !src) return;
     video.muted = true;
-    video.play().then(
-      () => setPlaying(true),
-      () => setPlaying(false),
-    );
+    void video.play();
   }, [src]);
 
-  const toggle = () => {
-    const video = ref.current;
-    if (!video) return;
-    if (video.paused) void video.play().then(() => setPlaying(true));
-    else {
-      video.pause();
-      setPlaying(false);
-    }
-  };
-
-  return { ref, src, playing, toggle };
+  return { ref, src };
 }
 
 export function HomeHero() {
@@ -136,19 +122,7 @@ export function HomeHero() {
             <ArrowDown className="h-3.5 w-3.5 animate-bounce" aria-hidden="true" />
             Faites défiler
           </span>
-          <span className="flex items-center gap-3">
-            <span>{heroVideo.caption}</span>
-            {video.src && (
-              <button
-                type="button"
-                onClick={video.toggle}
-                aria-label={video.playing ? 'Mettre la vidéo en pause' : 'Lire la vidéo'}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/20 text-white/80 transition-colors hover:border-white hover:text-white"
-              >
-                {video.playing ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
-              </button>
-            )}
-          </span>
+          <span>{heroVideo.caption}</span>
         </div>
       </div>
     </section>
