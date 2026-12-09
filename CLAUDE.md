@@ -26,7 +26,7 @@ There is no test runner or linter configured; `npm run build` (type check + bund
 - Source photo `03-presentation-plan-construction-evenement.jpg` (third-party "GROUPE EICG" branding) is deliberately excluded.
 - Current photos are **provisional** (low-res, from social media, some watermarked). Expect them to be replaced.
 - The logo (`LogoMark` in `src/components/ui/Logo.tsx`, `public/favicon.svg`) is a provisional design.
-- The contact form must **never fake a successful send**: without `VITE_WEB3FORMS_ACCESS_KEY` it validates, then offers prefilled email / WhatsApp links.
+- The contact form must **never fake a successful send**: without `WEB3FORMS_ACCESS_KEY` it validates, then offers prefilled email / WhatsApp links.
 - French typography: use a non-breaking space (U+00A0) before `: ? ! ;` and inside `« »` in copy — but never inside code expressions (ternaries).
 
 ## Architecture

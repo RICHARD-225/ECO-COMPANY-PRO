@@ -56,7 +56,7 @@ export function quoteWhatsapp(v: QuoteValues): string {
 }
 
 /** Clé Web3Forms (variable d'environnement). Sans clé, aucun envoi direct n'est possible. */
-export const web3formsKey = (import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined)?.trim() || '';
+export const web3formsKey = (import.meta.env.WEB3FORMS_ACCESS_KEY as string | undefined)?.trim() || '';
 
 export async function sendQuote(v: QuoteValues, botcheck: boolean): Promise<void> {
   const res = await fetch('https://api.web3forms.com/submit', {
