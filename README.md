@@ -15,7 +15,7 @@ npm run preview   # prévisualiser la version de production
 ## Activer la réception des demandes de devis
 
 1. Créer une clé gratuite sur [web3forms.com](https://web3forms.com) avec l'adresse eco.company.sarl@gmail.com.
-2. Copier `.env.example` en `.env` et renseigner `VITE_WEB3FORMS_KEY=...` (ou la définir dans l'hébergeur).
+2. Copier `.env.example` en `.env` et renseigner `VITE_WEB3FORMS_ACCESS_KEY=...` (ou la définir dans l'hébergeur).
 3. Reconstruire le site (`npm run build`).
 
 Sans clé, le formulaire valide les champs puis propose d'envoyer la demande pré-remplie par email ou WhatsApp : aucun faux message de succès n'est affiché.
