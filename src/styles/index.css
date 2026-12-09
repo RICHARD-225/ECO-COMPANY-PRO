@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+
+/* ───────────── Design tokens ───────────── */
+@theme {
+  --color-navy-950: #071226;
+  --color-navy-900: #0b1b33;
+  --color-navy-800: #0f2444;
+  --color-navy-700: #1b3760;
+  --color-navy-600: #2a4a7a;
+  --color-navy-300: #9db0cc;
+
+  --color-leaf-700: #12623f;
+  --color-leaf-600: #18794e; /* vert texte/boutons sur fond clair (AA) */
+  --color-leaf-500: #22955f;
+  --color-leaf-400: #3fb67a; /* vert sur fond sombre */
+  --color-leaf-100: #e2f3ea;
+  --color-leaf-50: #f0f9f4;
+
+  --color-ember-500: #e07a1f; /* accent orange — usage discret */
+
+  --color-mist-50: #f6f8fb;
+  --color-mist-100: #edf1f6;
+  --color-mist-200: #dfe5ee;
+  --color-mist-300: #c8d1de;
+
+  --color-ink: #0d1a2d;
+  --color-body: #4a5a71;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Source Serif 4', ui-serif, Georgia, 'Times New Roman', serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-card: 0 1px 2px rgb(11 27 51 / 0.04), 0 8px 24px -12px rgb(11 27 51 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(11 27 51 / 0.04), 0 24px 48px -20px rgb(11 27 51 / 0.28);
+}
+
+/* ───────────── Base ───────────── */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-white font-sans text-ink;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-balance;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-leaf-400/30 text-ink;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-leaf-500;
+  }
+  img,
+  video {
+    @apply max-w-full;
+  }
+}
+
+/* Lenis (défilement fluide) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* ───────────── Utilitaires maison ───────────── */
+@utility container-site {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1280px;
+  padding-inline: 1rem;
+  @media (width >= 40rem) {
+    padding-inline: 1.5rem;
+  }
+  @media (width >= 64rem) {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* Trame « plan d'architecte » discrète pour les fonds sombres */
+@utility bg-blueprint {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@utility bg-blueprint-light {
+  background-image:
+    linear-gradient(rgb(11 27 51 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(11 27 51 / 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Masque pour les reveals de lignes SplitText */
+.split-line {
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+/* Boîte de dialogue native */
+dialog::backdrop {
+  background: rgb(7 18 38 / 0.82);
+  backdrop-filter: blur(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

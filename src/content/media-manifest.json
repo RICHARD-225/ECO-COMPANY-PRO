@@ -1,0 +1,357 @@
+{
+  "equipe-chantier-coffrage": {
+    "width": 526,
+    "height": 524,
+    "variants": {
+      "avif": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/equipe/equipe-chantier-coffrage-526.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/equipe/equipe-chantier-coffrage-526.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoUABQAPu1qrVCppaQjqAqpMB2JYwClrBBf+dT/TSfmtrANBTMPAADMnu8hYKfKs0IfeLYBz1JJAQOH0iJUwAZHzlmPCx5jQGaWNhbID41fEPlPsLxQ3Ox3ltpTBI8/QIKGyS+yZdl4S8JQAKEWTdin19/93tbgAAA="
+  },
+  "equipe-revue-de-plans": {
+    "width": 810,
+    "height": 540,
+    "variants": {
+      "avif": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/equipe/equipe-revue-de-plans-480.avif"
+        },
+        {
+          "w": 810,
+          "src": "/assets/eco-company/equipe/equipe-revue-de-plans-810.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/equipe/equipe-revue-de-plans-480.webp"
+        },
+        {
+          "w": 810,
+          "src": "/assets/eco-company/equipe/equipe-revue-de-plans-810.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JbACdMoADNc/l/CtI8U27RADLIDjzsQV21CWNV89uAFdmWI01+IDFEBECuuaoQIllEydpRvhk26dZERO2rjI7bCg5lDX2xDUb7W1lIiAJOdvVaP0W69cWn9RGaeKm9PROZAAA"
+  },
+  "ferraillage-dalle-beton": {
+    "width": 443,
+    "height": 590,
+    "variants": {
+      "avif": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/ferraillage-dalle-beton-443.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/ferraillage-dalle-beton-443.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBQCdASoUABsAPuFUpU2opCOiN/qoARAcCWIAnTm/gM5Zxb3cBfYygCqyP4p+gN/t28tBQvPLAADJ4ZB0Zug9rB9WW0+W9SengklAq5O0ufxMJgDNu6CsRDb38Up8V+itX3cO3SBkrMfsmswuZ1nz1OF1Cq8eol+Nz6mvdc0xS9iW8WiIEIGbbpWgOEpCKL7mmeMKSXaQOa7wi4AAAA=="
+  },
+  "batiment-r1-en-construction": {
+    "width": 577,
+    "height": 238,
+    "variants": {
+      "avif": [
+        {
+          "w": 577,
+          "src": "/assets/eco-company/chantiers/batiment-r1-en-construction-577.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 577,
+          "src": "/assets/eco-company/chantiers/batiment-r1-en-construction-577.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoUAAgAPu1kq04ppaQiMAgBMB2JQBYdhH5jtDgSBzdmwAAA/gCaOongoLp0hZiCeJeXfAJ/IBdN30yB/fhp/7x1wppvYCp4f9nrSqxnDAgAAA=="
+  },
+  "coffrage-escalier-beton": {
+    "width": 590,
+    "height": 443,
+    "variants": {
+      "avif": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/chantiers/coffrage-escalier-beton-590.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/chantiers/coffrage-escalier-beton-590.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoUAA8APu1iqk4ppaQiMAgBMB2JZQDMHBo7YlbQqbe7ygAA/IyjlyD39E3Zkd0Hh+M2wJRdrqnNaHJ/XJDEA0xKuyVDImLb2/BVYWOKClIVAT/mgUgAAA=="
+  },
+  "charpente-metallique-pose-poteaux": {
+    "width": 526,
+    "height": 788,
+    "variants": {
+      "avif": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/chantiers/charpente-metallique-pose-poteaux-526.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/chantiers/charpente-metallique-pose-poteaux-526.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACQBQCdASoUAB4APu1gp02ppSOiMAgBMB2JaAC1GzL6DrACVE33koZJCd2UOh6ic4QKEMK8AAD9aTpWZMOmsvuSYstinJqDvLwuaRBMtQvabvlh30M8hOMhoIFBRVSqH+woVr2sq47Irt1ny2Zz5cA1sjTEh99aUw7KMwXORfS3Qt6+23cNBOnmasBQkCps0j/8XbeDKbW9TT7X6NFuh6yacpEGFYSTBY+blRXgu8au97/wnUwsNNEAAAA="
+  },
+  "charpente-metallique-platines-ancrage": {
+    "width": 526,
+    "height": 788,
+    "variants": {
+      "avif": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/chantiers/charpente-metallique-platines-ancrage-526.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 526,
+          "src": "/assets/eco-company/chantiers/charpente-metallique-platines-ancrage-526.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBQCdASoUAB4APu1iqE2ppaOiMAgBMB2JQBfYBHvtMw4Jp/SFDdoypLI8JBjItAYAAOJvnrpbZ/QHJw/E5RGj5ssAcbSqaTUuSMGsqLtdYiRHW7dEavDWJbsjH6H81rfUzsnuB6uKZvCU63ePO0nDFINvaNc7Q0J77OA4UiFaw18r6yTRgFn/JpD9pn/lmGNBsIvBIAA="
+  },
+  "essai-sol-terrain-01": {
+    "width": 443,
+    "height": 590,
+    "variants": {
+      "avif": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/essai-sol-terrain-01-443.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/essai-sol-terrain-01-443.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBACdASoUABsAPu1eqk2ppKQiMBgMATAdiUAZZYI/9yuyAA4VWazF7ryRtb8iAAD+7Xz1fE+W3L1l5lLZ9QkDoAaoudYcf95TcarhjCbCwH+WSvq0eVRzvyGQGdSS5tIvZExdi/ehHsJNgqacvaqacOtoSc8WkHY7rML2cOIb+DjwhSNXG+dyecYAipIAAAA="
+  },
+  "essai-sol-terrain-02": {
+    "width": 443,
+    "height": 590,
+    "variants": {
+      "avif": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/essai-sol-terrain-02-443.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 443,
+          "src": "/assets/eco-company/chantiers/essai-sol-terrain-02-443.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBQCdASoUABsAPu1ur1IppiQiqAgBMB2JZADCgBCRltOCzNp8FFqqSc90ulxLZO0AAAD+kb9AWPuRJY57hd1eGJXSkbPQOdIv5B8QEZjLQOySMkq72kWNlvzjuKn96+lO7DtFjgwjSnxKXzaQqB5O5lNMhV1YOvSfHTiamfKopFbGoKrPJbR9uGd5LU703DxtxU/OyWWFetCH/BP6h943JYYPAAAA"
+  },
+  "coulage-beton-plancher": {
+    "width": 563,
+    "height": 482,
+    "variants": {
+      "avif": [
+        {
+          "w": 563,
+          "src": "/assets/eco-company/chantiers/coulage-beton-plancher-563.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 563,
+          "src": "/assets/eco-company/chantiers/coulage-beton-plancher-563.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoUABEAPu1eqE6ppKOiMBgMATAdiWUAxvQKSGrL5CV2PsgVmB54NRIAAP6epwmN4KlgTWzUaYRIKPt+rtvVqt9n2aUzBMUoIWPIALe0HQLA7mXnkQgdk0ZQxoirUZzxPFIK/J9vxTPgNB8W6AAAAA=="
+  },
+  "maconnerie-mur-parpaings": {
+    "width": 590,
+    "height": 443,
+    "variants": {
+      "avif": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/chantiers/maconnerie-mur-parpaings-590.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/chantiers/maconnerie-mur-parpaings-590.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCdMoADVQLrB08b6mE6YADyiF9S+7wDqMIW5HohXplNXs1spuob442aCz8x5EaW3c84o0Ro6WfABnRWqXtFJCCEP9Sd7zv6rHOdAeAAAA=="
+  },
+  "villa-contemporaine-rendu-3d": {
+    "width": 712,
+    "height": 540,
+    "variants": {
+      "avif": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/conception/villa-contemporaine-rendu-3d-480.avif"
+        },
+        {
+          "w": 712,
+          "src": "/assets/eco-company/conception/villa-contemporaine-rendu-3d-712.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/conception/villa-contemporaine-rendu-3d-480.webp"
+        },
+        {
+          "w": 712,
+          "src": "/assets/eco-company/conception/villa-contemporaine-rendu-3d-712.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoUAA8APu1kqU2ppaOiMAgBMB2JYwCdACIj/mU7HtHoJwfHAAD+rtYFuGGHXnXShgKIPh7fpTAUClTBmlLuAwgLIr82iBd8g1J0oRIva/3n4Ju5hajjmEXH96jGDpDwAAA="
+  },
+  "pavillon-charpente-metallique-rendu-3d": {
+    "width": 590,
+    "height": 332,
+    "variants": {
+      "avif": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/pavillon-charpente-metallique-rendu-3d-590.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/pavillon-charpente-metallique-rendu-3d-590.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JZAC7ACBhysHbgV0AAP5NtDDsA1zSh81auq/W8MnnuO+wA/iPVf2dd5MyZerIy4y2SPQsG9V+b2dVMvCFVh2e8hHP6TAA"
+  },
+  "salle-reunion-rendu-3d": {
+    "width": 590,
+    "height": 332,
+    "variants": {
+      "avif": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/salle-reunion-rendu-3d-590.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/salle-reunion-rendu-3d-590.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoUAAsAPu1kqU2ppaQiMAgBMB2JYwCdAB6uEVk89MI2xJoAAPuclFaXqrOY+VAJuYdyJ3avCvEHabscNF5PWeI54BJ9JnSMKX/BILKokV06Pg6iQ5yjQRa4AAA="
+  },
+  "bureau-salle-reunion-vitree-rendu-3d": {
+    "width": 590,
+    "height": 332,
+    "variants": {
+      "avif": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/bureau-salle-reunion-vitree-rendu-3d-590.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 590,
+          "src": "/assets/eco-company/conception/bureau-salle-reunion-vitree-rendu-3d-590.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoUAAsAPu1iqU2ppaQiMAgBMB2JZQCdMoADAWMC/jFQySEtwAD9jcSQAvz3YhG32KX3nWzrQ1jOkWZ314VBJRQ0OSeL/sEyMhgFvADOphoMnlLEfsmYpisEcAA="
+  },
+  "elevation-mosquee-planche-c01": {
+    "width": 720,
+    "height": 514,
+    "variants": {
+      "avif": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/plans/elevation-mosquee-planche-c01-480.avif"
+        },
+        {
+          "w": 720,
+          "src": "/assets/eco-company/plans/elevation-mosquee-planche-c01-720.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/plans/elevation-mosquee-planche-c01-480.webp"
+        },
+        {
+          "w": 720,
+          "src": "/assets/eco-company/plans/elevation-mosquee-planche-c01-720.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAwCdASoUAA4APu1iqk2ppaQiMAgBMB2JaQAAW+yGnKJ2tUhkgAD+8c1OOMLm0HrYTtKzBF3Bppd6cRavQAAA"
+  },
+  "maquette-bim-revit": {
+    "width": 960,
+    "height": 509,
+    "variants": {
+      "avif": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/plans/maquette-bim-revit-480.avif"
+        },
+        {
+          "w": 960,
+          "src": "/assets/eco-company/plans/maquette-bim-revit-960.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 480,
+          "src": "/assets/eco-company/plans/maquette-bim-revit-480.webp"
+        },
+        {
+          "w": 960,
+          "src": "/assets/eco-company/plans/maquette-bim-revit-960.webp"
+        }
+      ]
+    },
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoUAAsAPu1iqU2ppaQiMAgBMB2JZQDKACHhwzeF8sk9gvgVwAD+7ZyM95KsDdpZMiM7O6ndcje1RNZj+9N3rXbC+XwuelpOqRB9kpzJN58uK1egAAA="
+  }
+}
